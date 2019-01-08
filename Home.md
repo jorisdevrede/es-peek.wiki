@@ -1,4 +1,4 @@
-
+# Intro
 [dataset](https://www.kaggle.com/jrobischon/wikipedia-movie-plots/home)
 
 ```python
@@ -70,6 +70,14 @@ PUT _template/wiki_plots
   }
 }
 ```
+
+# Topics
+## Search
+## Aggregation
+## Visualization
+## Mappings
+## Analyzers
+## SQL
 
 ```
 GET _xpack/sql?format=txt
